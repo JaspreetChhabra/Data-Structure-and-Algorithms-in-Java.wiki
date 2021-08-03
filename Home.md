@@ -56,6 +56,8 @@
 
 2. [Permutations](https://github.com/JaspreetChhabra/Data-Structure-and-Algorithms-in-Java/blob/main/src/Algorithms/Backtracking/Medium/Permutations.java)
 
+3. [Rat in a Maze](https://github.com/JaspreetChhabra/Data-Structure-and-Algorithms-in-Java/blob/main/src/Algorithms/Backtracking/Medium/RatInAMaze.java)
+
 ## Algorithms
 
 1. [Dutch National Flag](https://github.com/JaspreetChhabra/Data-Structure-and-Algorithms-in-Java/blob/490c0021aaa5e2b79bb61b104020a4f5350478d1/src/Array/Medium/SortColors.java)
